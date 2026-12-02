@@ -23,6 +23,8 @@ An end-to-end experimentation and statistical inference project evaluating the i
 | Subgroup Analysis | Logistic regression, interaction terms, Wald test, likelihood ratio test |
 | Decision Making | Business impact projection, risk assessment, rollout strategy |
 
+![Experiment conversion results](assets/conversion-results.svg)
+
 ## Key Results
 
 | Metric | Result |

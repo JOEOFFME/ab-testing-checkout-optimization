@@ -25,6 +25,8 @@ An end-to-end experimentation and statistical inference project evaluating the i
 
 ![Experiment conversion results](assets/conversion-results.svg)
 
+![Conversion lift and 95% confidence interval](assets/conversion-ci.svg)
+
 ## Key Results
 
 | Metric | Result |

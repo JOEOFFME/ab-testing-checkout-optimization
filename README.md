@@ -69,4 +69,23 @@ Python, NumPy, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn and Jupyter Noteb
 
 ## Getting Started
 
-Clone the repository, install the dependencies from requirements.txt and execute the notebooks in sequential order.
+```bash
+git clone https://github.com/JOEOFFME/ab-testing-checkout-optimization.git
+cd ab-testing-checkout-optimization
+python -m venv .venv
+# Activate .venv for your operating system
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Open the notebooks in this sequence:
+
+1. `notebooks/01_design_and_power.ipynb`
+2. `notebooks/02_data_audit.ipynb`
+3. `notebooks/03_primary_analysis.ipynb`
+4. `notebooks/04_secondary_and_guardrails.ipynb`
+5. `notebooks/05_decision.ipynb`
+
+The experiment dataset is stored at `data/experiment.csv`. If notebook paths assume a particular working directory, adjust them accordingly. This setup has not been independently executed from a fresh clone.
+
+**Interpretation note:** The results are conditional on the data and experiment assumptions; the forward projections do not guarantee future outcomes.
